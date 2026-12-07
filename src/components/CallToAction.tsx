@@ -1,5 +1,6 @@
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
+import { appUrl } from '@/lib/appLinks'
 
 export function CallToAction() {
   return (
@@ -20,7 +21,7 @@ export function CallToAction() {
             <span className="whitespace-nowrap">フリープランで</span>
             <span className="whitespace-nowrap">今すぐお試しいただけます。</span>
           </p>
-          <Button href="https://gekiapp.tocca.systems/auth/sign-up" color="white" className="mt-10">
+          <Button href={appUrl('signUp', 'cta')} color="white" className="mt-10">
             無料で始める
           </Button>
         </div>

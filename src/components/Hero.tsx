@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
+import { appUrl } from '@/lib/appLinks'
 
 export function Hero() {
   return (
@@ -25,7 +26,7 @@ export function Hero() {
         <span className="sm:whitespace-nowrap">公演ごとのタスク、スケジュール、メンバーを一元化して、制作進行をスムーズに。</span>
       </p>
       <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center sm:gap-x-6">
-        <Button href="https://gekiapp.tocca.systems/auth/sign-up">
+        <Button href={appUrl('signUp', 'hero')}>
           無料で始める
         </Button>
         <Button href="#features" variant="outline">

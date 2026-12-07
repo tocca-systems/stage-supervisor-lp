@@ -13,6 +13,7 @@ import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
 import { Logo } from '@/components/Logo'
 import { NavLink } from '@/components/NavLink'
+import { appUrl } from '@/lib/appLinks'
 
 function MobileNavLink({
   href,
@@ -77,7 +78,7 @@ function MobileNavigation() {
         <MobileNavLink href="/guide">使い方</MobileNavLink>
         <MobileNavLink href="/news">お知らせ</MobileNavLink>
         <hr className="m-2 border-slate-300/40" />
-        <MobileNavLink href="https://gekiapp.tocca.systems/auth/sign-in">ログイン</MobileNavLink>
+        <MobileNavLink href={appUrl('signIn', 'header-mobile')}>ログイン</MobileNavLink>
       </PopoverPanel>
     </Popover>
   )
@@ -101,9 +102,9 @@ export function Header() {
           </div>
           <div className="flex items-center gap-x-5 md:gap-x-8">
             <div className="hidden md:block">
-              <NavLink href="https://gekiapp.tocca.systems/auth/sign-in">ログイン</NavLink>
+              <NavLink href={appUrl('signIn', 'header')}>ログイン</NavLink>
             </div>
-            <Button href="https://gekiapp.tocca.systems/auth/sign-up" color="blue">
+            <Button href={appUrl('signUp', 'header')} color="blue">
               <span>
                 無料で始める
               </span>
