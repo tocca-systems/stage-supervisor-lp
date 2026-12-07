@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Container } from '@/components/Container'
 import { Button } from '@/components/Button'
 import { GuideContent } from '@/components/GuideContent'
+import { appUrl } from '@/lib/appLinks'
 
 export default function GuidePage() {
   return (
@@ -54,7 +55,7 @@ export default function GuidePage() {
               <span className="whitespace-nowrap">フリープランなら無料で、</span>
               <span className="whitespace-nowrap">すぐにお試しいただけます。</span>
             </p>
-            <Button href="https://gekiapp.tocca.systems/auth/sign-up" color="white" className="mt-10">
+            <Button href={appUrl('signUp', 'guide-cta')} color="white" className="mt-10">
               無料で始める
             </Button>
           </div>
