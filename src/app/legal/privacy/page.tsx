@@ -129,6 +129,7 @@ export default function PrivacyPage() {
                 <li><strong>Supabase</strong>（認証・データベース管理）</li>
                 <li><strong>Stripe</strong>（決済処理）</li>
                 <li><strong>メール配信サービス</strong>（通知・問い合わせ対応）</li>
+                <li><strong>Google 広告</strong>（Google LLC。広告の効果測定。詳しくは「8. Cookie等の利用について」）</li>
               </ul>
               <p className="text-gray-600 mt-2">
                 これらの事業者は、各社のプライバシーポリシーに基づき情報を管理します。
@@ -191,6 +192,22 @@ export default function PrivacyPage() {
                 これらのCookieの有効期間は最長90日間（招待情報は1日間）です。
                 記録した情報は、利用登録をされた場合に限り、当該アカウントと紐づけて当社のサーバーに保存し、
                 第三者に送信・提供することはありません。
+              </p>
+              <p className="text-gray-600 mb-2">
+                また、当社は広告の効果測定のため、Google LLC が提供する Google 広告のタグ（Googleタグ）を、
+                本サービスの紹介サイト（geki.tocca.systems）の各ページ、ならびに本サービスの利用登録・ログインの画面、
+                団体作成の画面、および利用登録・団体作成の完了直後の画面で使用します（チケット予約・予約確認の画面では使用しません）。
+                これらの画面では、閲覧したページのURL（本サービスの画面ではクエリ文字列を除く）、広告のクリックを識別する情報、
+                Cookie等の識別子、IPアドレス、ブラウザ・端末の情報、および利用登録・団体作成が完了した旨が Google LLC に送信されます。
+                氏名・メールアドレス等は送信しません。Google による情報の取扱いは
+                <a href="https://policies.google.com/privacy" className="text-cyan-600 hover:underline" target="_blank" rel="noopener noreferrer">
+                  Google のプライバシーポリシー
+                </a>
+                をご確認ください。広告のパーソナライズは
+                <a href="https://adssettings.google.com/" className="text-cyan-600 hover:underline" target="_blank" rel="noopener noreferrer">
+                  Google の広告設定
+                </a>
+                で無効にできます。
               </p>
               <p className="text-gray-600">
                 ユーザーは、ブラウザの設定によりCookieを無効にすることができます。
