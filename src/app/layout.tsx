@@ -2,6 +2,7 @@ import { type Metadata } from 'next'
 import { Inter, Noto_Sans_JP } from 'next/font/google'
 import clsx from 'clsx'
 
+import { InboundSourceKeeper } from '@/components/InboundSourceKeeper'
 import '@/styles/tailwind.css'
 
 export const metadata: Metadata = {
@@ -60,7 +61,10 @@ export default function RootLayout({
         notoSansJP.variable,
       )}
     >
-      <body className="flex min-h-full flex-col overflow-x-hidden">{children}</body>
+      <body className="flex min-h-full flex-col overflow-x-hidden">
+        <InboundSourceKeeper />
+        {children}
+      </body>
     </html>
   )
 }
