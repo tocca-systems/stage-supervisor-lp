@@ -122,9 +122,17 @@ export default function PrivacyPage() {
                 <li><strong>Supabase</strong>（認証・データベース管理）</li>
                 <li><strong>Stripe</strong>（決済処理）</li>
                 <li><strong>メール配信サービス</strong>（通知・問い合わせ対応）</li>
+                <li><strong>Anthropic（Claude）</strong>（問い合わせへの返信文案の作成）</li>
               </ul>
               <p className="text-gray-600 mt-2">
                 これらの事業者は、各社のプライバシーポリシーに基づき情報を管理します。
+              </p>
+              <p className="text-gray-600 mt-2">
+                お問い合わせへの回答にあたり、お問い合わせの種別・件名・本文を Anthropic の AI サービス（Claude）で処理し、
+                返信文案および回答のための調査メモの作成に利用することがあります。
+                その際、アカウントの氏名・メールアドレスや団体名は送信せず、
+                本文中に記載されたメールアドレス・電話番号は伏せ字に置き換えて送信します。
+                作成された文案は当社の担当者が確認・修正したうえで回答に用い、AI がお客様へ直接回答を送信することはありません。
               </p>
             </Section>
 
@@ -208,6 +216,7 @@ export default function PrivacyPage() {
                 </a>
               </p>
               <p className="mt-4">【制定日】2025年12月17日</p>
+              <p>【最終改定日】2026年12月11日</p>
             </div>
           </div>
         </div>
