@@ -4,6 +4,7 @@ import clsx from 'clsx'
 
 import { GoogleTag } from '@/components/GoogleTag'
 import { InboundSourceKeeper } from '@/components/InboundSourceKeeper'
+import { MetaPixel } from '@/components/MetaPixel'
 import '@/styles/tailwind.css'
 
 export const metadata: Metadata = {
@@ -64,6 +65,7 @@ export default function RootLayout({
     >
       <body className="flex min-h-full flex-col overflow-x-hidden">
         <GoogleTag />
+        <MetaPixel />
         <InboundSourceKeeper />
         {children}
       </body>
