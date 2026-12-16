@@ -3,7 +3,10 @@ import Link from 'next/link'
 import { Container } from '@/components/Container'
 import { Footer } from '@/components/Footer'
 import { Header } from '@/components/Header'
-import { newsEntries } from '@/data/news'
+import { getNewsEntries } from '@/lib/news'
+
+// SaaS のお知らせを1時間ごとに取り直す（src/lib/news.ts と同じ値）
+export const revalidate = 3600
 
 export const metadata: Metadata = {
   title: 'お知らせ・更新履歴',
@@ -12,15 +15,17 @@ export const metadata: Metadata = {
 }
 
 function formatDate(date: string): string {
-  const d = new Date(date)
+  const d = new Date(`${date}T00:00:00+09:00`)
   return d.toLocaleDateString('ja-JP', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
+    timeZone: 'Asia/Tokyo',
   })
 }
 
-export default function NewsPage() {
+export default async function NewsPage() {
+  const newsEntries = await getNewsEntries()
   return (
     <>
       <Header />
