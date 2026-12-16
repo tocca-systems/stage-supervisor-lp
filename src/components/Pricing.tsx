@@ -2,6 +2,7 @@ import clsx from 'clsx'
 
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
+import { appUrl } from '@/lib/appLinks'
 
 function SwirlyDoodle(props: React.ComponentPropsWithoutRef<'svg'>) {
   return (
@@ -143,7 +144,7 @@ export function Pricing() {
             name="フリープラン"
             price="¥0"
             description="小規模チームや個人での利用に最適。基本機能をすべて無料で。"
-            href="https://gekiapp.tocca.systems/auth/sign-up"
+            href={appUrl('signUp', 'pricing-free')}
             features={[
               '公演1件（先着100団体は3件まで）',
               'メンバー10名まで',
@@ -164,7 +165,7 @@ export function Pricing() {
             priceUnit="/月"
             subPrice="¥10,000/年"
             description="複数公演を並行管理。プロの制作チームに。"
-            href="https://gekiapp.tocca.systems/auth/sign-up"
+            href={appUrl('signUp', 'pricing-standard')}
             features={[
               'フリープランのすべての機能',
               '公演数 無制限',

@@ -69,7 +69,13 @@ export default function PrivacyPage() {
                   <li>ログイン情報、アクセス日時</li>
                   <li>IPアドレス</li>
                   <li>ブラウザ・端末情報</li>
-                  <li>Cookie等の識別情報（使用する場合）</li>
+                  <li>Cookie等の識別情報</li>
+                  <li>
+                    本サービスへの流入元に関する情報（参照元のウェブサイトのURL、広告・キャンペーン等を識別するパラメータ、最初と直近の訪問で閲覧したページ、閲覧日時）
+                  </li>
+                  <li>
+                    利用登録の経路に関する情報（通常登録・招待リンク経由の別、招待元の団体・公演、登録に用いた認証方式）
+                  </li>
                 </ul>
               </SubSection>
 
@@ -94,6 +100,7 @@ export default function PrivacyPage() {
                 <li>本サービスの提供・運営のため</li>
                 <li>ユーザー認証、アカウント管理のため</li>
                 <li>サービスの改善、機能開発のため</li>
+                <li>本サービスの認知・利用登録に至る経路の分析、広報・集客施策の効果測定のため</li>
                 <li>問い合わせ対応、サポート対応のため</li>
                 <li>重要なお知らせ、通知の送信のため</li>
                 <li>利用規約違反等への対応のため</li>
@@ -123,6 +130,8 @@ export default function PrivacyPage() {
                 <li><strong>Stripe</strong>（決済処理）</li>
                 <li><strong>メール配信サービス</strong>（通知・問い合わせ対応）</li>
                 <li><strong>Anthropic（Claude）</strong>（問い合わせへの返信文案の作成）</li>
+                <li><strong>Google 広告</strong>（Google LLC。広告の効果測定。詳しくは「8. Cookie等の利用について」）</li>
+                <li><strong>Meta ピクセル</strong>（Meta Platforms, Inc.。広告の効果測定。詳しくは「8. Cookie等の利用について」）</li>
               </ul>
               <p className="text-gray-600 mt-2">
                 これらの事業者は、各社のプライバシーポリシーに基づき情報を管理します。
@@ -181,10 +190,54 @@ export default function PrivacyPage() {
 
             {/* 8. Cookie等の利用について */}
             <Section title="8. Cookie等の利用について">
+              <p className="text-gray-600 mb-2">
+                当社は、ログイン状態の維持等の本サービスの提供、利便性の向上、利用状況の把握および
+                本サービスへの流入元の分析のため、Cookie等の技術を使用します。
+              </p>
+              <p className="text-gray-600 mb-2">
+                流入元の分析のために使用するCookieには、本サービスを最初に訪問した際と直近に外部サイト等から
+                訪問した際の参照元のURL（ドメインとパスのみ）、広告・キャンペーン等を識別するパラメータ、
+                最初と直近の訪問で閲覧したページおよび日時、ならびに招待リンクを開いた場合の招待情報を記録します。
+                これらのCookieの有効期間は最長90日間（招待情報は1日間）です。
+                記録した情報は、利用登録をされた場合に限り、当該アカウントと紐づけて当社のサーバーに保存し、
+                第三者に送信・提供することはありません（なお、下記の広告のタグを使用する画面では、閲覧したページのURL等が各社に送信されます）。
+              </p>
+              <p className="text-gray-600 mb-2">
+                また、当社は広告の効果測定のため、Google LLC が提供する Google 広告のタグ（Googleタグ）を、
+                本サービスの紹介サイト（geki.tocca.systems）の各ページ、ならびに本サービスの利用登録・ログイン・パスワード再設定の画面、
+                団体作成の画面、および利用登録・団体作成の完了直後の画面で使用する場合があります（チケット予約・予約確認の画面では使用しません）。
+                これらの画面では、閲覧したページおよび直前に閲覧したページのURL（本サービスの画面ではクエリ文字列を除く）、広告のクリックを識別する情報、
+                Cookie等の識別子、IPアドレス、ブラウザ・端末の情報、および利用登録・団体作成が完了した旨が Google LLC に送信されます。
+                氏名・メールアドレス等は送信しません。Google による情報の取扱いは
+                <a href="https://policies.google.com/privacy" className="text-cyan-600 hover:underline" target="_blank" rel="noopener noreferrer">
+                  Google のプライバシーポリシー
+                </a>
+                をご確認ください。広告のパーソナライズは
+                <a href="https://adssettings.google.com/" className="text-cyan-600 hover:underline" target="_blank" rel="noopener noreferrer">
+                  Google の広告設定
+                </a>
+                で無効にできます。
+              </p>
+              <p className="text-gray-600 mb-2">
+                同様に、当社は広告の効果測定のため、Meta Platforms, Inc. が提供する Meta ピクセルを、
+                本サービスの紹介サイト（geki.tocca.systems）の各ページ、ならびに本サービスの利用登録・ログイン・パスワード再設定の画面、
+                団体作成の画面、および利用登録・団体作成の完了直後の画面で使用します
+                （チケット予約・予約確認の画面、およびメールアドレス等をURLに含む画面では使用しません）。
+                これらの画面では、閲覧したページおよび直前に閲覧したページのURL、広告のクリックを識別する情報、
+                Cookie等の識別子、IPアドレス、ブラウザ・端末の情報、および利用登録・団体作成が完了した旨が
+                Meta Platforms, Inc. に送信されます。氏名・メールアドレス等は送信しません。Meta による情報の取扱いは
+                <a href="https://www.facebook.com/privacy/policy/" className="text-cyan-600 hover:underline" target="_blank" rel="noopener noreferrer">
+                  Meta のプライバシーポリシー
+                </a>
+                をご確認ください。広告に利用される情報は
+                <a href="https://www.facebook.com/adpreferences/ad_settings" className="text-cyan-600 hover:underline" target="_blank" rel="noopener noreferrer">
+                  Meta の広告設定
+                </a>
+                で管理できます。
+              </p>
               <p className="text-gray-600">
-                当社は、サービスの利便性向上および利用状況の把握のため、
-                Cookie等の技術を使用する場合があります。
-                ユーザーは、ブラウザ設定によりCookieを無効にすることができます。
+                ユーザーは、ブラウザの設定によりCookieを無効にすることができます。
+                ただし、Cookieを無効にした場合、本サービスの一部機能が利用できなくなることがあります。
               </p>
             </Section>
 
@@ -216,7 +269,7 @@ export default function PrivacyPage() {
                 </a>
               </p>
               <p className="mt-4">【制定日】2025年12月17日</p>
-              <p>【最終改定日】2026年12月11日</p>
+              <p>【最終改定日】2026年12月16日</p>
             </div>
           </div>
         </div>
