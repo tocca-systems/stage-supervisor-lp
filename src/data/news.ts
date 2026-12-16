@@ -6,8 +6,10 @@ export type NewsEntry = {
 }
 
 /**
- * LP に表示する更新履歴（新しいものが先頭）。
- * SaaS 側で機能をリリースしたら、ここに追記してください。
+ * LP に直接書いた過去の更新履歴（新しいものが先頭）。
+ * 2026-12 以降の新機能は SaaS（stage-supervisor-saas）の src/data/announcements.ts に書く。
+ * /news はそれを /api/public/announcements から読み、ここの分と合わせて表示する（src/lib/news.ts）。
+ * ここに追記するのは、SaaS のお知らせに出さない LP だけの告知のときに限る。
  */
 export const newsEntries: NewsEntry[] = [
   {
