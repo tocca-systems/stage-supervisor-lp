@@ -4,7 +4,7 @@ GEKI TOCCA（舞台・演劇等の制作進行管理SaaS）のランディング
 
 ## 技術スタック
 
-- [Next.js](https://nextjs.org) 15
+- [Next.js](https://nextjs.org) 16
 - [Tailwind CSS](https://tailwindcss.com)
 - [Headless UI](https://headlessui.dev)
 - TypeScript
