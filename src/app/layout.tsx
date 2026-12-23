@@ -57,6 +57,8 @@ export default function RootLayout({
   return (
     <html
       lang="ja"
+      // 16系から、画面の移動のときにスムーズスクロールを止めるには、この指定が要る（15系までは既定でそうなっていた）
+      data-scroll-behavior="smooth"
       className={clsx(
         'h-full scroll-smooth bg-white antialiased overflow-x-hidden',
         inter.variable,
