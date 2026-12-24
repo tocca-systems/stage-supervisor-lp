@@ -1,5 +1,10 @@
 import Image from 'next/image'
 import clsx from 'clsx'
+import { Phrase } from '@/components/Phrase'
+
+// 見出しが1行に入らないとき（大きな文字の設定など）は、「スケジュール｜管理」のように意味の切れ目で折る
+const titleWithBreak = (title: string) =>
+  title === 'チケット予約管理' ? 'チケット｜予約管理' : title.replace(/(管理|作成|招待|調整)$/, '｜$1')
 
 const steps = [
   {
@@ -147,13 +152,14 @@ export function GuideContent({ hasBudgetImage = true }: { hasBudgetImage?: boole
               <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-cyan-500 to-teal-500 text-lg font-bold text-white shadow-md">
                 {step.number}
               </span>
-              <div className="flex items-center gap-3">
+              {/* 狭い幅では、バッジを次の行へ回し、見出しを語の途中で折らない（GEKI_TOCCA-14） */}
+              <div className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-1">
                 <span className="text-cyan-600">{step.icon}</span>
                 <h2 className="text-xl font-semibold text-slate-900 sm:text-2xl">
-                  {step.title}
+                  <Phrase>{titleWithBreak(step.title)}</Phrase>
                 </h2>
                 {'badge' in step && step.badge && (
-                  <span className="inline-flex items-center rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-medium text-amber-800">
+                  <span className="inline-flex items-center whitespace-nowrap rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-medium text-amber-800">
                     {step.badge}
                   </span>
                 )}
