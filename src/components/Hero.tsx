@@ -7,7 +7,7 @@ import { Phrase } from '@/components/Phrase'
 export function Hero() {
   return (
     <Container className="pt-16 pb-16 text-center lg:pt-24">
-      <h1 className="mx-auto max-w-4xl font-display text-3xl font-medium tracking-tight text-slate-900 sm:text-5xl lg:text-6xl xl:max-w-none xl:whitespace-nowrap">
+      <h1 className="mx-auto max-w-4xl font-display text-3xl font-medium tracking-tight text-slate-900 sm:text-5xl lg:max-w-none xl:whitespace-nowrap lg:text-6xl">
         <Phrase>舞台制作の</Phrase>
         <span className="relative whitespace-nowrap text-cyan-600">
           <svg
@@ -23,7 +23,7 @@ export function Hero() {
         <Phrase>をもっと｜シンプルに。</Phrase>
       </h1>
       <p className="mx-auto mt-6 max-w-2xl text-lg tracking-tight text-slate-700">
-        <Phrase chunks className="md:inline md:whitespace-nowrap">演劇・｜イベント制作チームのための｜管理ツール。</Phrase>
+        <Phrase chunks className="md:inline md:whitespace-nowrap">演劇・イベント｜制作チームのための｜管理ツール。</Phrase>
         <Phrase chunks className="md:inline md:whitespace-nowrap">公演ごとの｜タスク、｜スケジュール、｜メンバーを｜一元化して、｜制作進行を｜スムーズに。</Phrase>
       </p>
       <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center sm:gap-x-6">
