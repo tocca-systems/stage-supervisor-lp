@@ -3,6 +3,7 @@ import clsx from 'clsx'
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
 import { appUrl } from '@/lib/appLinks'
+import { Phrase } from '@/components/Phrase'
 
 function SwirlyDoodle(props: React.ComponentPropsWithoutRef<'svg'>) {
   return (
@@ -128,15 +129,15 @@ export function Pricing() {
       <Container>
         <div className="md:text-center">
           <h2 className="font-display text-3xl tracking-tight text-white sm:text-4xl">
-            <span className="relative sm:whitespace-nowrap">
+            <span className="relative break-keep wrap-anywhere sm:whitespace-nowrap">
               <SwirlyDoodle className="absolute top-1/2 left-0 h-[1em] w-full fill-cyan-400" />
-              <span className="relative">シンプルな料金</span>
+              <span className="relative">シンプルな<wbr />料金</span>
             </span>
-            <span className="inline-block max-w-full">で、すべての機能を。</span>
+            <Phrase>で、すべての｜機能を。</Phrase>
           </h2>
           <p className="mt-4 text-lg text-slate-400">
-            <span className="inline-block max-w-full">まずは無料プランでお試しください。</span>
-            <span className="inline-block max-w-full">チームの規模に合わせてアップグレードできます。</span>
+            <Phrase>まずは｜無料プランで｜お試しください。</Phrase>
+            <Phrase>チームの規模に｜合わせて｜アップグレード｜できます。</Phrase>
           </p>
         </div>
         <div className="mx-auto mt-16 grid max-w-2xl grid-cols-1 items-stretch gap-y-10 lg:max-w-4xl lg:grid-cols-2 lg:gap-x-8">

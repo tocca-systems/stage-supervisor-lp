@@ -4,6 +4,7 @@ import Image from 'next/image'
 import clsx from 'clsx'
 
 import { Container } from '@/components/Container'
+import { Phrase } from '@/components/Phrase'
 
 const features = [
   {
@@ -81,11 +82,11 @@ export function SecondaryFeatures() {
       <Container>
         <div className="mx-auto max-w-2xl md:text-center">
           <h2 className="font-display text-3xl tracking-tight text-slate-900 sm:text-4xl">
-            実際の画面をご紹介
+            <Phrase>実際の画面を｜ご紹介</Phrase>
           </h2>
           <p className="mt-4 text-lg tracking-tight text-slate-700">
-            <span className="inline-block max-w-full">シンプルで直感的なインターフェース。</span>
-            <span className="inline-block max-w-full">誰でもすぐに使い始められます。</span>
+            <Phrase>シンプルで｜直感的な｜インターフェース。</Phrase>
+            <Phrase>誰でも｜すぐに｜使い始められます。</Phrase>
           </p>
         </div>
 

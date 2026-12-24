@@ -3,6 +3,7 @@ import { Container } from '@/components/Container'
 import { Button } from '@/components/Button'
 import { GuideContent } from '@/components/GuideContent'
 import { appUrl } from '@/lib/appLinks'
+import { Phrase } from '@/components/Phrase'
 
 export default function GuidePage() {
   return (
@@ -22,14 +23,14 @@ export default function GuidePage() {
           </Link>
 
           <h1 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl">
-            使い方ガイド
+            <Phrase>使い方｜ガイド</Phrase>
           </h1>
           <p className="mt-4 text-lg text-cyan-100 max-w-2xl">
-            <span className="inline-block max-w-full">10ステップで、</span>
-            <span className="inline-block max-w-full">チームの公演管理を始められます。</span>
+            <Phrase>10ステップで、</Phrase>
+            <Phrase>チームの｜公演管理を｜始められます。</Phrase>
             <br className="hidden sm:block" />
-            <span className="inline-block max-w-full">アカウント作成からチケット予約管理まで、</span>
-            <span className="inline-block max-w-full">順番にご紹介します。</span>
+            <Phrase>アカウント作成から｜チケット｜予約管理まで、</Phrase>
+            <Phrase>順番に｜ご紹介します。</Phrase>
           </p>
         </Container>
       </section>
@@ -49,11 +50,11 @@ export default function GuidePage() {
         <Container className="relative">
           <div className="mx-auto max-w-lg text-center">
             <h2 className="font-display text-3xl tracking-tight text-white sm:text-4xl">
-              さっそく始めてみましょう
+              <Phrase>さっそく｜始めて｜みましょう</Phrase>
             </h2>
             <p className="mt-4 text-lg tracking-tight text-cyan-100">
-              <span className="inline-block max-w-full">フリープランなら無料で、</span>
-              <span className="inline-block max-w-full">すぐにお試しいただけます。</span>
+              <Phrase>フリープランなら｜無料で、</Phrase>
+              <Phrase>すぐに｜お試しいただけます。</Phrase>
             </p>
             <Button href={appUrl('signUp', 'guide-cta')} color="white" className="mt-10">
               無料で始める

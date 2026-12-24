@@ -1,4 +1,5 @@
 import { Container } from '@/components/Container'
+import { Phrase } from '@/components/Phrase'
 
 const features = [
   {
@@ -65,12 +66,12 @@ export function TheaterTerminology() {
         {/* メインメッセージ */}
         <div className="mx-auto max-w-3xl md:text-center">
           <h2 className="font-display text-3xl tracking-tight text-slate-900 sm:text-4xl">
-            <span className="inline-block max-w-full">もう複数のツールは</span>
-            <span className="inline-block max-w-full text-cyan-600">必要ありません。</span>
+            <Phrase>もう｜複数の｜ツールは</Phrase>
+            <Phrase className="text-cyan-600">必要｜ありません。</Phrase>
           </h2>
           <p className="mt-4 text-lg tracking-tight text-slate-600">
-            <span className="inline-block max-w-full">スケジュール、タスク、ファイル、メンバー、予算。</span>
-            <span className="inline-block max-w-full">バラバラだった管理を公演ごとに一元化。</span>
+            <Phrase>スケジュール、｜タスク、｜ファイル、｜メンバー、｜予算。</Phrase>
+            <Phrase>バラバラだった管理を｜公演ごとに｜一元化。</Phrase>
           </p>
         </div>
 
@@ -116,10 +117,10 @@ export function TheaterTerminology() {
         {/* キャッチコピー */}
         <div className="mt-12 sm:mt-16 text-center">
           <p className="text-2xl font-display text-slate-900 sm:text-3xl">
-            複数のツールを行き来する必要はもうありません。
+            <Phrase>複数のツールを｜行き来する｜必要は｜もうありません。</Phrase>
           </p>
           <p className="mt-3 text-lg text-cyan-600 font-medium">
-            公演に必要なすべてが、ここに揃っています。
+            <Phrase>公演に必要な｜すべてが、｜ここに｜揃っています。</Phrase>
           </p>
         </div>
       </Container>
