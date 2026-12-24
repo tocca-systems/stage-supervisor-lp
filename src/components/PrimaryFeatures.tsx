@@ -117,12 +117,12 @@ export function PrimaryFeatures() {
       <Container className="relative">
         <div className="max-w-2xl md:mx-auto md:text-center xl:max-w-none">
           <h2 className="font-display text-3xl tracking-tight text-white sm:text-4xl md:text-5xl">
-            <span className="whitespace-nowrap">舞台制作に必要な機能を、</span>
-            <span className="whitespace-nowrap">ひとつに。</span>
+            <span className="inline-block max-w-full">舞台制作に必要な機能を、</span>
+            <span className="inline-block max-w-full">ひとつに。</span>
           </h2>
           <p className="mt-6 text-lg tracking-tight text-cyan-100">
-            <span className="whitespace-nowrap">タスク・スケジュール・メンバー管理を一元化。</span>
-            <span className="whitespace-nowrap">チーム全員が同じ情報を共有できます。</span>
+            <span className="inline-block max-w-full">タスク・スケジュール・メンバー管理を一元化。</span>
+            <span className="inline-block max-w-full">チーム全員が同じ情報を共有できます。</span>
           </p>
         </div>
         <TabGroup

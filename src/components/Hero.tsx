@@ -7,7 +7,7 @@ export function Hero() {
   return (
     <Container className="pt-16 pb-16 text-center lg:pt-24">
       <h1 className="mx-auto max-w-4xl font-display text-3xl font-medium tracking-tight text-slate-900 sm:text-5xl lg:max-w-none lg:whitespace-nowrap lg:text-6xl">
-        <span className="whitespace-nowrap">舞台制作の</span>
+        <span className="inline-block max-w-full">舞台制作の</span>
         <span className="relative whitespace-nowrap text-cyan-600">
           <svg
             aria-hidden="true"
@@ -19,7 +19,7 @@ export function Hero() {
           </svg>
           <span className="relative">タスク管理</span>
         </span>
-        <span className="whitespace-nowrap">をもっとシンプルに。</span>
+        <span className="inline-block max-w-full">をもっとシンプルに。</span>
       </h1>
       <p className="mx-auto mt-6 max-w-2xl text-lg tracking-tight text-slate-700">
         <span className="sm:whitespace-nowrap">演劇・イベント制作チームのための管理ツール。</span>

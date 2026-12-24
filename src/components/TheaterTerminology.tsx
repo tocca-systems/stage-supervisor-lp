@@ -65,12 +65,12 @@ export function TheaterTerminology() {
         {/* メインメッセージ */}
         <div className="mx-auto max-w-3xl md:text-center">
           <h2 className="font-display text-3xl tracking-tight text-slate-900 sm:text-4xl">
-            <span className="whitespace-nowrap">もう複数のツールは</span>
-            <span className="whitespace-nowrap text-cyan-600">必要ありません。</span>
+            <span className="inline-block max-w-full">もう複数のツールは</span>
+            <span className="inline-block max-w-full text-cyan-600">必要ありません。</span>
           </h2>
           <p className="mt-4 text-lg tracking-tight text-slate-600">
-            <span className="whitespace-nowrap">スケジュール、タスク、ファイル、メンバー、予算。</span>
-            <span className="whitespace-nowrap">バラバラだった管理を公演ごとに一元化。</span>
+            <span className="inline-block max-w-full">スケジュール、タスク、ファイル、メンバー、予算。</span>
+            <span className="inline-block max-w-full">バラバラだった管理を公演ごとに一元化。</span>
           </p>
         </div>
 
