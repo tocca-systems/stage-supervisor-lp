@@ -23,7 +23,7 @@ export function Hero() {
         <Phrase>をもっと｜シンプルに。</Phrase>
       </h1>
       <p className="mx-auto mt-6 max-w-2xl text-lg tracking-tight text-slate-700">
-        <Phrase chunks className="md:inline md:whitespace-nowrap">演劇・｜イベント制作チームの｜ための｜管理ツール。</Phrase>
+        <Phrase chunks className="md:inline md:whitespace-nowrap">演劇・｜イベント制作チームのための｜管理ツール。</Phrase>
         <Phrase chunks className="md:inline md:whitespace-nowrap">公演ごとの｜タスク、｜スケジュール、｜メンバーを｜一元化して、｜制作進行を｜スムーズに。</Phrase>
       </p>
       <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center sm:gap-x-6">

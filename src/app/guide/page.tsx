@@ -29,7 +29,7 @@ export default function GuidePage() {
             <Phrase>10ステップで、</Phrase>
             <Phrase>チームの｜公演管理を｜始められます。</Phrase>
             <br className="hidden sm:block" />
-            <Phrase>アカウント作成から｜チケット｜予約管理まで、</Phrase>
+            <Phrase>アカウント作成から｜チケット予約管理まで、</Phrase>
             <Phrase>順番に｜ご紹介します。</Phrase>
           </p>
         </Container>
@@ -50,7 +50,7 @@ export default function GuidePage() {
         <Container className="relative">
           <div className="mx-auto max-w-lg text-center">
             <h2 className="font-display text-3xl tracking-tight text-white sm:text-4xl">
-              <Phrase>さっそく｜始めて｜みましょう</Phrase>
+              <Phrase>さっそく｜始めてみましょう</Phrase>
             </h2>
             <p className="mt-4 text-lg tracking-tight text-cyan-100">
               <Phrase>フリープランなら｜無料で、</Phrase>

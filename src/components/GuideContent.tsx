@@ -3,7 +3,8 @@ import clsx from 'clsx'
 import { Phrase } from '@/components/Phrase'
 
 // 見出しが1行に入らないとき（大きな文字の設定など）は、「スケジュール｜管理」のように意味の切れ目で折る
-const titleWithBreak = (title: string) => title.replace(/(管理|作成|招待|調整)$/, '｜$1')
+const titleWithBreak = (title: string) =>
+  title === 'チケット予約管理' ? 'チケット｜予約管理' : title.replace(/(管理|作成|招待|調整)$/, '｜$1')
 
 const steps = [
   {
