@@ -7,7 +7,7 @@ import { Phrase } from '@/components/Phrase'
 export function Hero() {
   return (
     <Container className="pt-16 pb-16 text-center lg:pt-24">
-      <h1 className="mx-auto max-w-4xl font-display text-3xl font-medium tracking-tight text-slate-900 sm:text-5xl lg:max-w-none lg:whitespace-nowrap lg:text-6xl">
+      <h1 className="mx-auto max-w-4xl font-display text-3xl font-medium tracking-tight text-slate-900 sm:text-5xl lg:text-6xl xl:max-w-none xl:whitespace-nowrap">
         <Phrase>舞台制作の</Phrase>
         <span className="relative whitespace-nowrap text-cyan-600">
           <svg
