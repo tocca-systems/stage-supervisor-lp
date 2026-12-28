@@ -1,6 +1,7 @@
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
 import { appUrl } from '@/lib/appLinks'
+import { Phrase } from '@/components/Phrase'
 
 export function CallToAction() {
   return (
@@ -12,14 +13,14 @@ export function CallToAction() {
       <Container className="relative">
         <div className="mx-auto max-w-lg text-center">
           <h2 className="font-display text-3xl tracking-tight text-white sm:text-4xl">
-            今すぐ始めましょう
+            <Phrase>今すぐ｜始めましょう</Phrase>
           </h2>
           <p className="mt-4 text-lg tracking-tight text-cyan-100">
-            <span className="whitespace-nowrap">チームの制作進行を、</span>
-            <span className="whitespace-nowrap">もっとスムーズに。</span>
+            <Phrase>チームの｜制作進行を、</Phrase>
+            <Phrase>もっと｜スムーズに。</Phrase>
             <br className="hidden sm:block" />
-            <span className="whitespace-nowrap">フリープランで</span>
-            <span className="whitespace-nowrap">今すぐお試しいただけます。</span>
+            <Phrase>フリープランで</Phrase>
+            <Phrase>今すぐ｜お試しいただけます。</Phrase>
           </p>
           <Button href={appUrl('signUp', 'cta')} color="white" className="mt-10">
             無料で始める

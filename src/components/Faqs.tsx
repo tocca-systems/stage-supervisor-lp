@@ -1,4 +1,5 @@
 import { Container } from '@/components/Container'
+import { Phrase } from '@/components/Phrase'
 
 const faqs = [
   [
@@ -67,7 +68,7 @@ export function Faqs() {
             id="faq-title"
             className="font-display text-3xl tracking-tight text-slate-900 sm:text-4xl"
           >
-            よくあるご質問
+            <Phrase>よくある｜ご質問</Phrase>
           </h2>
           <p className="mt-4 text-lg tracking-tight text-slate-700">
             ご不明な点がございましたら、お気軽にお問い合わせください。
